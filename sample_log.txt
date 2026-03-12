@@ -1,0 +1,7 @@
+INFO: User login successful
+ERROR: Database connection failed
+WARNING: Disk space low
+INFO: File uploaded
+ERROR: Invalid password
+INFO: Logout successful
+WARNING: High memory usage
